@@ -1,0 +1,14 @@
+feedbrake
+.vercel
+.git
+node_modules
+_scripts
+package.json
+package-lock.json
+clean_menu.js
+rename_nodesim.js
+update_menu_text.js
+debug_layout.txt
+alien_raw.html
+alien-clone-project
+index-alien.html
