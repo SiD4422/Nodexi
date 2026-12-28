@@ -164,39 +164,25 @@
   </div>
 </section>
 
-<!-- Deep Dive (Styles & Colors) -->
+<!-- Deep Dive (Architecture & Core Modules) -->
 <section style="max-width: var(--max); margin: 0 auto 160px; padding: 0 5%;">
-  <div class="glass-card reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 80px;">
-    
+  <div class="glass-card reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(28px, 5vw, 80px);">
     <div>
-      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 24px; letter-spacing: -0.02em;">Design Language</h3>
-      <p style="font-size: 16px; color: rgba(255,255,255,0.8); line-height: 1.8; font-weight: 300;">
-        Featuring a modern, responsive, glassmorphism design system with dark mode. The UI is crafted to prioritize the live physics engine and real-time nodal analysis while keeping the interactive circuit sandbox highly visual and engaging.
+      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 24px; letter-spacing: -0.02em;">System Architecture</h3>
+      <p style="font-size: 16px; color: rgba(255,255,255,0.82); line-height: 1.8; font-weight: 300;">
+        Built as a virtual laboratory for Electrical & Electronics Engineering experiments—combining governing physical equations (such as Steinhart-Hart / exponential thermistor resistance curves and bridge circuits) with interactive parameter controls, live response plotting, and guided verification tables.
       </p>
     </div>
-
     <div>
-      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 32px; letter-spacing: -0.02em;">Color Palette</h3>
-      <div style="display: flex; gap: 24px; flex-wrap: wrap;">
-        
-          <div style="display: flex; flex-direction: column; gap: 16px; align-items: center; cursor: pointer;" onclick="navigator.clipboard.writeText('#1a1025');">
-            <div style="width: 80px; height: 80px; border-radius: 24px; background: #1a1025; box-shadow: 0 10px 30px #1a102540, inset 0 0 0 1px rgba(255,255,255,0.1); transform: rotate(-5deg); transition: transform 0.4s ease;" onmouseover="this.style.transform='rotate(0deg) scale(1.1)'" onmouseout="this.style.transform='rotate(-5deg) scale(1)'"></div>
-            <span style="font-size: 12px; font-family: var(--mono); color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px;">#1a1025</span>
-          </div>
-        
-          <div style="display: flex; flex-direction: column; gap: 16px; align-items: center; cursor: pointer;" onclick="navigator.clipboard.writeText('#4d9eff');">
-            <div style="width: 80px; height: 80px; border-radius: 24px; background: #4d9eff; box-shadow: 0 10px 30px #4d9eff40, inset 0 0 0 1px rgba(255,255,255,0.1); transform: rotate(-5deg); transition: transform 0.4s ease;" onmouseover="this.style.transform='rotate(0deg) scale(1.1)'" onmouseout="this.style.transform='rotate(-5deg) scale(1)'"></div>
-            <span style="font-size: 12px; font-family: var(--mono); color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px;">#4d9eff</span>
-          </div>
-        
-          <div style="display: flex; flex-direction: column; gap: 16px; align-items: center; cursor: pointer;" onclick="navigator.clipboard.writeText('#0a0a0a');">
-            <div style="width: 80px; height: 80px; border-radius: 24px; background: #0a0a0a; box-shadow: 0 10px 30px #0a0a0a40, inset 0 0 0 1px rgba(255,255,255,0.1); transform: rotate(-5deg); transition: transform 0.4s ease;" onmouseover="this.style.transform='rotate(0deg) scale(1.1)'" onmouseout="this.style.transform='rotate(-5deg) scale(1)'"></div>
-            <span style="font-size: 12px; font-family: var(--mono); color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px;">#0a0a0a</span>
-          </div>
-        
+      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 28px; letter-spacing: -0.02em;">Core Modules</h3>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Parametric Sensor Equations</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Live Output Curve Plotting</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Thermistor & Bridge Experiments</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Real-Time Value Readouts</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Structured Lab Modules</span>
       </div>
     </div>
-
   </div>
 </section>
 

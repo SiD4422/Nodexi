@@ -164,39 +164,25 @@
   </div>
 </section>
 
-<!-- Deep Dive (Styles & Colors) -->
+<!-- Deep Dive (Architecture & Core Modules) -->
 <section style="max-width: var(--max); margin: 0 auto 160px; padding: 0 5%;">
-  <div class="glass-card reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 80px;">
-    
+  <div class="glass-card reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(28px, 5vw, 80px);">
     <div>
-      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 24px; letter-spacing: -0.02em;">Design Language</h3>
-      <p style="font-size: 16px; color: rgba(255,255,255,0.8); line-height: 1.8; font-weight: 300;">
-        We embraced a highly technical, dark-mode-first aesthetic with glowing neon accents (green and cyan) to mimic the feel of actual electronic testing equipment and logic analyzers. The typography is monospaced and sharp, emphasizing precision and engineering.
+      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 24px; letter-spacing: -0.02em;">System Architecture</h3>
+      <p style="font-size: 16px; color: rgba(255,255,255,0.82); line-height: 1.8; font-weight: 300;">
+        Adopted at SRMIST across 2,000+ engineering students for digital electronics lab coursework. Evaluates combinational and sequential logic graphs in real time—spanning basic gates, flip-flops, MSI blocks, Karnaugh Map (K-Map) minimization views, and multi-language code export directly in the browser.
       </p>
     </div>
-
     <div>
-      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 32px; letter-spacing: -0.02em;">Color Palette</h3>
-      <div style="display: flex; gap: 24px; flex-wrap: wrap;">
-        
-          <div style="display: flex; flex-direction: column; gap: 16px; align-items: center; cursor: pointer;" onclick="navigator.clipboard.writeText('#0c0814');">
-            <div style="width: 80px; height: 80px; border-radius: 24px; background: #0c0814; box-shadow: 0 10px 30px #0c081440, inset 0 0 0 1px rgba(255,255,255,0.1); transform: rotate(-5deg); transition: transform 0.4s ease;" onmouseover="this.style.transform='rotate(0deg) scale(1.1)'" onmouseout="this.style.transform='rotate(-5deg) scale(1)'"></div>
-            <span style="font-size: 12px; font-family: var(--mono); color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px;">#0c0814</span>
-          </div>
-        
-          <div style="display: flex; flex-direction: column; gap: 16px; align-items: center; cursor: pointer;" onclick="navigator.clipboard.writeText('#00ffaa');">
-            <div style="width: 80px; height: 80px; border-radius: 24px; background: #00ffaa; box-shadow: 0 10px 30px #00ffaa40, inset 0 0 0 1px rgba(255,255,255,0.1); transform: rotate(-5deg); transition: transform 0.4s ease;" onmouseover="this.style.transform='rotate(0deg) scale(1.1)'" onmouseout="this.style.transform='rotate(-5deg) scale(1)'"></div>
-            <span style="font-size: 12px; font-family: var(--mono); color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px;">#00ffaa</span>
-          </div>
-        
-          <div style="display: flex; flex-direction: column; gap: 16px; align-items: center; cursor: pointer;" onclick="navigator.clipboard.writeText('#00e5ff');">
-            <div style="width: 80px; height: 80px; border-radius: 24px; background: #00e5ff; box-shadow: 0 10px 30px #00e5ff40, inset 0 0 0 1px rgba(255,255,255,0.1); transform: rotate(-5deg); transition: transform 0.4s ease;" onmouseover="this.style.transform='rotate(0deg) scale(1.1)'" onmouseout="this.style.transform='rotate(-5deg) scale(1)'"></div>
-            <span style="font-size: 12px; font-family: var(--mono); color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px;">#00e5ff</span>
-          </div>
-        
+      <h3 style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 28px; letter-spacing: -0.02em;">Core Modules</h3>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Event-Driven Logic Graph</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Flip-Flops & MSI Components</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Interactive K-Map Visualizer</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">Multi-Language Code Export</span>
+        <span style="font-size: 13px; font-family: var(--mono); font-weight: 600; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px;">University-Scale Adoption (2k+)</span>
       </div>
     </div>
-
   </div>
 </section>
 
