@@ -4,10 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Capabilities | Nodexi</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2.1" />
+  <link rel="stylesheet" href="style.css?v=2.2" />
 </head>
 <body>
 
@@ -19,10 +20,16 @@
 
 <!-- ======================== NAVBAR ======================== -->
 <nav class="nav" id="navbar">
-  <a href="index.html" class="nav-logo" style="text-decoration:none; text-transform: uppercase; letter-spacing: 4px; font-size: 28px; font-weight: 800;">NODEXI</a>
-  <div class="nav-right" style="display: flex; gap: 16px; align-items: center;">
-    <a href="https://calendly.com/siddharth02906/30min" target="_blank" class="btn btn-outline" style="font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 14px 28px; border-radius: 999px; text-decoration: none;" id="btn-book-call">BOOK A CALL ↗</a>
-    <button class="nav-menu-btn" id="menu-btn" aria-label="Open Menu" style="margin-left: 8px; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; flex-direction: column; gap: 5px;">
+  <a href="index.html" class="nav-logo" style="text-decoration:none; text-transform: uppercase; letter-spacing: 4px; font-size: 26px; font-weight: 800;">NODEXI</a>
+  <ul class="nav-links">
+    <li><a href="projects.html">Work</a></li>
+    <li><a href="services.html" class="active-tab">Capabilities</a></li>
+    <li><a href="about.html">Founder</a></li>
+    <li><a href="https://feedbrake.vercel.app" target="_blank">FeedBrake</a></li>
+  </ul>
+  <div class="nav-right" style="display: flex; gap: 14px; align-items: center;">
+    <a href="https://calendly.com/siddharth02906/30min" target="_blank" class="btn btn-outline" style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 12px 24px; border-radius: 999px; text-decoration: none;" id="btn-book-call">BOOK A CALL ↗</a>
+    <button class="nav-menu-btn" id="menu-btn" aria-label="Open Menu" style="margin-left: 4px; width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; flex-direction: column; gap: 5px;">
       <span style="width: 18px; height: 1.5px; display: block;"></span>
       <span style="width: 18px; height: 1.5px; display: block;"></span>
     </button>
@@ -54,9 +61,9 @@
 <div style="padding-top:120px;"></div>
 
 <!-- PROCESS HERO -->
-<section class="reveal" style="padding: 0 60px 80px; max-width: var(--max); margin: 0 auto;">
+<section class="reveal page-hero-pad" style="padding-bottom: 64px;">
   <p class="section-eyebrow" style="text-align: left; margin-bottom: 24px;">Our Capabilities</p>
-  <h1 style="font-size: clamp(48px, 8vw, 110px); font-weight: 900; color: var(--black); line-height: 0.9; letter-spacing: -0.04em; text-transform: uppercase;">
+  <h1 style="font-size: clamp(44px, 8vw, 110px); font-weight: 900; color: var(--black); line-height: 0.9; letter-spacing: -0.04em; text-transform: uppercase;">
     What We<br><span class="hover-stroke">Build</span>
   </h1>
 </section>
@@ -190,9 +197,14 @@
         <div class="cta-text-sub">Let's turn your ideas into powerful digital products.</div>
       </div>
     </div>
-    <a href="https://calendly.com/siddharth02906/30min" target="_blank" class="btn btn-dark" style="background:#fff; color:#000; font-size:15px; padding:14px 28px;" id="btn-cta-book">
-      Book a Call ↗
-    </a>
+    <div class="cta-actions-row">
+      <a href="https://calendly.com/siddharth02906/30min" target="_blank" class="btn btn-dark" style="background:#fff; color:#000; font-size:14px; padding:14px 24px;" id="btn-cta-book">
+        Book a Call ↗
+      </a>
+      <a href="mailto:nodexi.official@gmail.com?subject=Nodexi%20Project%20Inquiry" class="btn btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.28); font-size:14px; padding:14px 22px;">
+        Email Us ↗
+      </a>
+    </div>
   </div>
 </section>
 
@@ -200,11 +212,11 @@
 <footer>
   <div class="footer" id="footer">
     <div class="footer-logo">Nodexi</div>
-    <div class="footer-copy">© 2025 Nodexi. All rights reserved.</div>
+    <div class="footer-copy">© 2026 Nodexi. All rights reserved.</div>
     <div class="footer-socials">
       <a href="https://www.linkedin.com/company/nodexi" target="_blank" class="footer-social-btn" title="LinkedIn">in</a>
       <a href="https://github.com/SiD4422" target="_blank" class="footer-social-btn" title="GitHub">GH</a>
-      <a href="mailto:hello@nodexi.com" class="footer-social-btn" title="Email">✉</a>
+      <a href="mailto:nodexi.official@gmail.com" class="footer-social-btn" title="Email">✉</a>
     </div>
   </div>
 
@@ -377,228 +389,6 @@
 </div>
 </footer>
 
-  <script src="app.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const modal = document.getElementById("booking-modal");
-    const overlay = document.getElementById("booking-modal-overlay");
-    const closeBtn = document.getElementById("booking-close");
-    const form = document.getElementById("booking-form");
-    const formContainer = document.getElementById("booking-form-container");
-    const successMsg = document.getElementById("booking-success");
-    
-    const step1 = document.getElementById("booking-step-1");
-    const step2 = document.getElementById("booking-step-2");
-    const btnNext = document.getElementById("btn-next-step");
-    const btnPrev = document.getElementById("btn-prev-step");
-    const btnConfirm = document.getElementById("btn-confirm-booking");
-    
-    const dateInput = document.getElementById("booking_date_input");
-    const timeInput = document.getElementById("booking_time_input");
-    const selectionText = document.getElementById("booking-selection");
-
-    let currentMonth = new Date().getMonth();
-    let currentYear = new Date().getFullYear();
-    let selectedFullDate = null;
-
-    if (!modal) return;
-
-    document.addEventListener("click", (e) => {
-      const trigger = e.target.closest("a[href^='mailto:'], a[href='#contact'], #btn-book-call, #btn-cta-book");
-      if (trigger) {
-        e.preventDefault();
-        modal.classList.add("active");
-      }
-    });
-
-    const closeModal = () => {
-      modal.classList.remove("active");
-      setTimeout(() => {
-        formContainer.style.display = "block";
-        successMsg.style.display = "none";
-        step1.style.display = "block";
-        step2.style.display = "none";
-        form.reset();
-        document.getElementById("booking-times").style.display = "none";
-        dateInput.value = "";
-        timeInput.value = "";
-        selectedFullDate = null;
-        updateConfirmBtn();
-      }, 500);
-    };
-
-    closeBtn.addEventListener("click", closeModal);
-    overlay.addEventListener("click", closeModal);
-
-    btnNext.addEventListener("click", () => {
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      step1.style.display = "none";
-      step2.style.display = "block";
-      generateCalendar();
-    });
-    
-    btnPrev.addEventListener("click", () => {
-      step2.style.display = "none";
-      step1.style.display = "block";
-    });
-
-    document.getElementById("dc-prev").addEventListener("click", () => {
-      currentMonth--;
-      if (currentMonth < 0) {
-        currentMonth = 11;
-        currentYear--;
-      }
-      generateCalendar();
-    });
-
-    document.getElementById("dc-next").addEventListener("click", () => {
-      currentMonth++;
-      if (currentMonth > 11) {
-        currentMonth = 0;
-        currentYear++;
-      }
-      generateCalendar();
-    });
-
-    function generateCalendar() {
-      const grid = document.getElementById("dc-grid");
-      const title = document.getElementById("dc-month-year");
-      const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-      
-      title.textContent = months[currentMonth] + " " + currentYear;
-      
-      const firstDay = new Date(currentYear, currentMonth, 1).getDay();
-      const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
-      const daysInPrevMonth = new Date(currentYear, currentMonth, 0).getDate();
-      
-      // Adjust to Monday start (0=Mon, ..., 6=Sun)
-      let startDay = firstDay - 1;
-      if (startDay === -1) startDay = 6;
-      
-      let html = "";
-      
-      // Prev month faded days
-      for (let i = startDay - 1; i >= 0; i--) {
-        html += "<div class="dc-day faded">" + (daysInPrevMonth - i) + "</div>";
-      }
-      
-      // Current month days
-      const today = new Date();
-      today.setHours(0,0,0,0);
-      
-      for (let i = 1; i <= daysInMonth; i++) {
-        const cellDate = new Date(currentYear, currentMonth, i);
-        const fullDateStr = cellDate.toDateString();
-        
-        let classes = "dc-day current-month";
-        // Fade out past days
-        if (cellDate < today) {
-           classes += " faded";
-        }
-        if (selectedFullDate === fullDateStr) {
-           classes += " active";
-        }
-        
-        html += "<div class="" + classes + "" data-date="" + fullDateStr + "">" + i + "</div>";
-      }
-      
-      // Next month faded days
-      const totalCells = startDay + daysInMonth;
-      const remainingCells = 42 - totalCells; // Fixed 6 rows
-      for (let i = 1; i <= remainingCells; i++) {
-        html += "<div class="dc-day faded">" + i + "</div>";
-      }
-      
-      grid.innerHTML = html;
-      
-      document.querySelectorAll(".dc-day.current-month:not(.faded)").forEach(day => {
-        day.addEventListener("click", function() {
-          document.querySelectorAll(".dc-day").forEach(d => d.classList.remove("active"));
-          this.classList.add("active");
-          selectedFullDate = this.getAttribute("data-date");
-          dateInput.value = selectedFullDate;
-          document.getElementById("selected-date-label").textContent = selectedFullDate;
-          
-          timeInput.value = "";
-          updateConfirmBtn();
-          generateTimes();
-          document.getElementById("booking-times").style.display = "block";
-        });
-      });
-    }
-
-    function generateTimes() {
-      const grid = document.getElementById("booking-times-grid");
-      const times = ["09:00 AM", "09:30 AM", "10:00 AM", "11:00 AM", "01:00 PM", "02:30 PM", "04:00 PM"];
-      let html = "";
-      times.forEach(t => {
-        html += "<div class="booking-time-pill" data-time="" + t + "">" + t + "</div>";
-      });
-      grid.innerHTML = html;
-      
-      document.querySelectorAll(".booking-time-pill").forEach(pill => {
-        pill.addEventListener("click", function() {
-          document.querySelectorAll(".booking-time-pill").forEach(p => p.classList.remove("active"));
-          this.classList.add("active");
-          timeInput.value = this.getAttribute("data-time");
-          updateConfirmBtn();
-        });
-      });
-    }
-
-    function updateConfirmBtn() {
-      if (dateInput.value && timeInput.value) {
-        selectionText.innerHTML = "<span style="color:var(--black);">" + dateInput.value + "</span> at <span style="color:var(--black);">" + timeInput.value + "</span>";
-        btnConfirm.style.opacity = "1";
-        btnConfirm.style.pointerEvents = "all";
-        btnConfirm.style.background = "var(--purple)";
-      } else {
-        selectionText.innerHTML = "No time selected";
-        btnConfirm.style.opacity = "0.5";
-        btnConfirm.style.pointerEvents = "none";
-        btnConfirm.style.background = "var(--black)";
-      }
-    }
-
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      btnConfirm.innerHTML = "Booking...";
-      btnConfirm.style.opacity = "0.7";
-      btnConfirm.style.pointerEvents = "none";
-      
-      const formData = new FormData(form);
-      fetch(form.action, {
-        method: "POST",
-        body: formData,
-        headers: { "Accept": "application/json" }
-      }).then(response => {
-        if (response.ok) {
-          formContainer.style.display = "none";
-          successMsg.style.display = "block";
-        } else {
-          alert("Oops! There was a problem submitting your request.");
-          btnConfirm.innerHTML = "Confirm Booking ✓";
-          btnConfirm.style.opacity = "1";
-          btnConfirm.style.pointerEvents = "all";
-        }
-      }).catch(error => {
-        alert("Oops! There was a problem submitting your request.");
-        btnConfirm.innerHTML = "Confirm Booking ✓";
-        btnConfirm.style.opacity = "1";
-        btnConfirm.style.pointerEvents = "all";
-      });
-    });
-  });
-</script>
-
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>
-
-
-
-
-
-
