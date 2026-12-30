@@ -106,6 +106,13 @@ const featuredProjects = [
     img: 'images/nodesim.png'
   },
   {
+    title: 'GateMeld',
+    desc: 'Zero-login browser digital logic simulator & offline PWA with Custom ICs, K-Map minimizer, 30 lab challenges, waveform analyzer, and Verilog export.',
+    tags: ['Digital Logic', 'K-Map & Verilog', 'Offline PWA'],
+    link: 'work-gatemeld.html',
+    img: 'images/gatemeld.png'
+  },
+  {
     title: 'Gateonix',
     desc: 'University-adopted digital logic simulator scaled to 2,000+ active engineering students at SRMIST with gate-level visualization.',
     tags: ['Digital Logic', '2,000+ Students', 'EdTech'],
